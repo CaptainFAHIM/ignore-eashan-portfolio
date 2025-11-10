@@ -1,14 +1,28 @@
-/* Basic theme tweaks */
+/* Modern, calming teal + slate palette */
 :root {
-  --brand: #0d6efd;
+  --brand: #2bb7a6;
+  --brand-dark: #187e73;
+  --bg-soft: #f7f9fc;
+  --text: #1f2937;
+  --muted: #6b7280;
+  /* Bootstrap color overrides */
+  --bs-primary: #2bb7a6;
+  --bs-primary-rgb: 43, 183, 166;
+  --bs-link-color: #2bb7a6;
+  --bs-link-hover-color: #187e73;
 }
 
 body {
   scroll-behavior: smooth;
+  color: var(--text);
+  background-color: #ffffff;
 }
 
+/* Make anchors land nicely below sticky navbar */
+section { scroll-margin-top: 72px; }
+
 .hero {
-  background: linear-gradient(135deg, #0d6efd 0%, #6610f2 100%);
+  background: linear-gradient(135deg, #1f4b5f 0%, #2bb7a6 100%);
   color: #fff;
 }
 
@@ -43,8 +57,14 @@ body {
 }
 
 .card-translucent {
-  background: rgba(255,255,255,0.85);
+  background: rgba(255,255,255,0.9);
 }
+
+/* Softer section backgrounds */
+#skills, #projects { background: var(--bg-soft); }
+
+/* Navbar link hover for better feel on light navbar */
+.navbar-light .navbar-nav .nav-link:hover { color: var(--brand-dark); }
 
 @media (max-width: 576px) {
   .profile-img { width: 140px; height: 140px; }
